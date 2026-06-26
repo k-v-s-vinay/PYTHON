@@ -1,0 +1,7 @@
+Vinay - Data Scientist, Data Science, 94
+Rahul - Python Developer, Python, 89
+Anitha - Data Analyst, Data Analysis, 78
+Raju - Power BI, Dashboards, 84
+Pavan - SQL Developer, Sql, 89
+Nani - Full stack, MERN, 95
+Sai - Java Developer, Java, 96

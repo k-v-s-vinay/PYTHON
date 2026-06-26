@@ -1,0 +1,1 @@
+Vinay-DataScientist,DataScience,94Rahul-PythonDeveloper,Python,89Anitha-DataAnalyst,DataAnalysis,78Raju-PowerBI,Dashboards,84Pavan-SQLDeveloper,Sql,89Nani-Fullstack,MERN,95Sai-JavaDeveloper,Java,96
